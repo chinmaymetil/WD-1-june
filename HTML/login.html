@@ -3,17 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <title>Login Page</title>
 </head>
-<body>
-  <center>  <h2>User Login</h2>
-    <form>
-        Email: <input type="email"><br>
-        Password: <input type="password"><br>
-        <br>
-        <input type="submit" value="Login">
+<body style="background-color: lightblue; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh;">
+
+    <h1>Login To Your Account</h1>
+
+    <form action="./application1.html">
+        <fieldset>
+            <table>
+                <h1 style="text-align: center;">Login Form</h1>
+                <tr>
+                    <td>
+                        <label for="email">Email ID:</label>
+                    </td>
+                    <td>
+                        <input type="email" id="email" name="email" placeholder="Enter your email ID" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="password">Password:</label>
+                    </td>
+                    <td>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input type="submit" value="Login" style="background-color: blue; width: 200px; height: 30px; margin: 10px; color: white;">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        Don't have an account?
+                        <a href="./register.html">Register here</a>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
     </form>
-    <br>
-    <a href="application1.html">Go to Application</a></center>
+
 </body>
 </html>

@@ -3,13 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Application</title>
+    <title>Document</title>
 </head>
-<body>
-   <center><h2>Application</h2>
-    <a href="personal.html">Personal Details</a><br>
-    <a href="education.html">Education Details</a><br>
-    <a href="document.html">Documents</a><br>
-    <a href="payment.html">Payment</a></center>
+<body style="background-color: rgb(168, 137, 149); align-items: center; justify-content: center; display: flex; flex-direction: column;">
+    <form>
+        <fieldset>
+            <table cellpadding="8">
+                <h1 style="text-align: center;">Welcome to the Application Portal</h1>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <h1>Application Form</h1>
+                    </td>
+                </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <p>Please fill out the application form by clicking on the buttons below:</p>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <a href="./personal.html"><button type="button" style="background-color: blue; width:200px; height:30px; margin:10px; color:white;">Personal Information</button></a>
+                    <br>
+                    <a href="./education.html"><button type="button" style="background-color: green; width:200px; height:30px; margin:10px; color:white; ">Education Details</button></a>
+                    <br>
+                    <a href="./document.html"><button type="button"   style="background-color: orange; width:200px; height:30px; margin:10px; color:white;">Documents Upload</button></a>  
+            <br>
+           <a href="./payment.html"><button type="button" style="background-color: red; width:200px; height:30px; margin:10px; color:white; ">Payment</button></a>
+        </fieldset>
+    </form>
 </body>
 </html>

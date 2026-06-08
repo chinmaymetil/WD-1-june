@@ -1,13 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Payment</title>
+    <title>Payment Page</title>
 </head>
-<body>
-    <h2>Payment</h2>
-    <p>UPI / Cash Options</p>
-    <a href="pay.html">Proceed to Pay</a>
+<body style="background-color: lightblue; align-items: center; justify-content: center; display: flex; flex-direction: column;">
+
+        <form action="./pay.html" align="center">
+            <fieldset style="padding: 20px; border-radius: 10px;">
+                <legend>Payment Details</legend>
+            <table cellpadding="10">
+                <h1 style="text-align: center;">Enter Your Payment Details</h1>
+                <tr>
+                    <td>Full Name:</td>
+                    <td><input type="text" placeholder="Enter Name" required></td>
+                </tr>
+
+                <tr>
+                    <td>Phone Number:</td>
+                    <td><input type="tel" placeholder="Enter Mobile Number" required></td>
+                </tr>
+
+                <tr>
+                    <td>Amount:</td>
+                    <td><input type="number" placeholder="Enter Amount" required></td>
+                </tr>
+
+                <tr>
+                    <td>Payment Method:</td>
+                    <td>
+                        <input type="radio" name="payment"> Credit Card
+                        <input type="radio" name="payment"> Debit Card
+                        <input type="radio" name="payment"> UPI
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Card Number:</td>
+                    <td><input type="text" placeholder="1234 5678 9012 3456"></td>
+                </tr>
+
+                <tr>
+                    <td>Expiry Date:</td>
+                    <td><input type="month"></td>
+                </tr>
+
+                <tr>
+                    <td>UPI ID:</td>
+                    <td><input type="text" placeholder="example@upi"></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Pay Now" style="background-color:red; width: 200px; height: 30px; color: white;">
+                        <input type="reset" value="Cancel" style="background-color:gray; width: 200px; height: 30px; color: white;">
+                    </td>
+                </tr>
+                
+            </table>
+             <br>
+         <a href="./application1.html"><button type="button" style="background-color:orange; width:200px; height:30px; color:white;">Back</button></a>
+        
+
+        </form>
+
+  
+
 </body>
 </html>

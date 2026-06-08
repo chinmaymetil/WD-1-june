@@ -3,12 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Education</title>
+    <title>Document</title>
 </head>
-<body>
-    <h2>Education Details</h2>
-    <p>College / School Info</p>
-    <p>Marks, Courses...</p>
-    <a href="application1.html">Back to Application</a>
+<body style="background-color: lightblue; align-items: center; justify-content: center; display: flex; flex-direction: column;">
+    <h1 style="text-align: center; color: blue;"> EDUCATION DETAILS </h1>
+    <form action="./documentsupload.html" align="center">
+        <fieldset style="padding: 20px; border-radius: 10px;">
+            <table cellpadding="8">
+                <h1 style="text-align: center;">Enter Your Education Details</h1>
+                <tr>
+                    <td><label for="highschool">10th(SSC) School Name:</label></td>
+                    <td><input type="text" id="highschool" name="highschool" placeholder="Enter your 10th school name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="sscpercentage">10th (SSC) Percentage:</label></td>
+                    <td><input type="text" id="sscpercentage" name="sscpercentage" placeholder="Enter your 10th percentage" required></td>
+                </tr>
+                <tr>
+                    <td><label for="hsccollege">12th(HSC) College Name:</label></td>
+                    <td><input type="text" id="hsccollege" name="hsccollege" placeholder="Enter your 12th college name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="hscpercentage">12th(HSC) Percentage:</label></td>
+                    <td><input type="text" id="hscpercentage" name="hscpercentage" placeholder="Enter your 12th percentage" required></td>
+                </tr>
+                <tr>
+                    <td><label for="graduation">Graduation College Name:</label></td>
+                    <td><input type="text" id="graduation" name="graduation" placeholder="Enter your graduation college name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="graduationpercentage">Graduation Percentage/CGPA:</label></td>
+                    <td><input type="text" id="graduationpercentage" name="graduationpercentage" placeholder="Enter your graduation percentage or CGPA" required></td>
+                </tr>
+            </table>
+
+               <a href="./applicationform.html"><button type="button" style="background-color:orange; width:200px; height:30px; color:white;">Back</button></a>
+                <input type="submit" value="Next" style="background-color:yellow; width:200px; height:30px; color:black;">
+          
+        </fieldset>
+    </form>
+    
 </body>
 </html>
