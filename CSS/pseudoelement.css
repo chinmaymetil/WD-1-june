@@ -1,0 +1,29 @@
+ /* Example 1: First letter */
+    p::first-letter {
+      font-size: 30px;
+      color: red;
+    }
+
+    /* Example 2: First line */
+    p::first-line {
+      font-weight: bold;
+      color: rgb(165, 97, 162);
+    }
+
+    /* Example 3: Before */
+    h2::before {
+      content: "👉 ";
+      color: rgb(128, 0, 0);
+    }
+
+    /* Example 4: After */
+    h2::after {
+      content: " ✅";
+      color: orange;
+    }
+
+    /* Example 5: Selection */
+    p::selection {
+      background: yellow;
+      color: black;
+    }

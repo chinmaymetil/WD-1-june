@@ -1,0 +1,28 @@
+ /* Example 1: Hover */
+    button:hover {
+      background-color: blue;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Example 2: First child */
+    p:first-child {
+      font-weight: bold;
+      color: rgb(233, 118, 217);
+    }
+
+    /* Example 3: nth-child */
+    li:nth-child(1) {
+      color: red;
+    }
+
+    /* Example 4: Focus */
+    input:focus {
+      border: 5px solid orange;
+      outline:chartreuse
+    }
+
+    /* Example 5: Visited */
+    a:visited {
+      color: rgba(102, 208, 235, 0.979);
+    }
