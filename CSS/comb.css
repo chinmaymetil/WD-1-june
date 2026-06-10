@@ -1,0 +1,21 @@
+/* combinator Html */
+
+/* Descendent CS */
+div p{
+    color: red;
+}
+
+/* Child CS */
+div>p{
+    font-style: italic;
+}
+
+/* Adjacent Sibling */
+div+p{
+    color: blueviolet;
+}
+
+/* General Sibling */
+div~p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

@@ -1,3 +1,36 @@
 h3{
     background-color: chocolate;
 }
+/* Selectors */
+/* Simple Selector */
+
+/* ID Selector */
+#h44{
+    color: chartreuse;
+}
+
+/* Class Selector */
+.c11{
+    color: aquamarine;
+}
+
+/* Tagname Selector */
+h2{
+    font-family: fantasy;
+}
+
+/* Grouping Selector */
+#h44,.c11,h2,p{
+    background-color: burlywood;
+}
+
+/* Universal Selector */
+*{
+    background-color: rgb(209, 41, 41);
+}
+
+/* Combinator Selector */
+
+/* Pseudo Class Selectgor */
+
+/* Pseudo Element Selector */

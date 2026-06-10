@@ -1,0 +1,38 @@
+/* Text Propeties */
+p{
+    color: green;
+    text-indent: 500px;
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-style: dotted;
+    text-transform: capitalize;
+}
+
+h1{
+    text-align: center;
+    text-shadow: 30px 30px 5px rebeccapurple;
+}
+
+/* Font Properties */
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    font-style: oblique;
+    font-variant: small-caps;
+    font-weight: 100;
+}
+
+section{
+    height: 90vh;
+    width: 100%;
+    background-image: url("../HTML/img4.png"), url("../HTML/a_man_standing_next_to_his_car_admiring_the_view_of_the_field_art-t2.jpg");
+    background-blend-mode: multiply;
+   /* background-color: beige;*/
+  /*  background: linear-gradient(orange, red, brown, black);
+   /* background-image: url("../HTML/img4.png");*/
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
