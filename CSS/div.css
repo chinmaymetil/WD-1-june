@@ -1,0 +1,21 @@
+section{
+    height: 90vh;
+    width: 100%;
+    border-style: dashed;
+}
+
+div{
+    border: 1px solid purple;
+    background-color: gray;
+    width: 300px;
+   
+}
+
+img{
+    height: 300px;
+    width: 290px;
+}
+
+.container{
+    display: flex;
+}
