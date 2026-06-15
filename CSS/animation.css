@@ -1,0 +1,43 @@
+div{
+    height: 300px;
+    width: 300px;
+    background:-radial-gradient(rgb(135,135,245), rgb(38,84,112), white);
+    animation: xyz  4s  ease-in-out 5s infinite;
+    margin-top: 70px;
+    margin-left: 100px;
+}
+@keyframes xyz{
+    0%{
+        background: linear-gradient(white, rgb(133,133,242));
+        border-radius:20px;
+        transform: rotate(45dg);
+        float:right;
+        transform: scale(1.7);
+      /*  display: none;*/
+    }
+    20%{
+        background: linear-gradient(pink, rgb(133,133,242));
+        border-radius:40px;
+        transform: rotate(90dg); 
+        margin-top: 400px;
+    }
+    40%{
+         background: linear-gradient(rgb(125,67,77), rgb(209,119,214), rgb(28,8,28));
+        border-radius:90px;
+        transform: rotate(180dg);
+        transform: scale(0.4);
+        opacity: 0.4;
+    }
+    60%{
+         background: linear-gradient(rgb(36,0,6), rgb(231,43,121), rgb(1,60,31));
+        border-radius:150px;
+        transform: rotate(270dg);
+        transform: scale(1.9);
+    }
+    80%{
+        backgroud:linear-gradient(rgb(239,141,21), rgb(248,59,16), rgb(100,2,2));
+        border-radius: 360px;
+        transform: rotate(360deg);
+        transform: skew(45deg);
+    }
+}
