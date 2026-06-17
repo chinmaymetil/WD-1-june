@@ -8,6 +8,33 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 </head>
 <body>
+    <!--alert-->
+    <div class="alert alert-danger alert-dismissible">
+        <strong>Its Warning!!! Harmfull to your device</strong>
+        <button class="btn btn-close" data-bs-dismiss="alert"></button>
+    </div>
+    <div class="alert alert-success alert-dismissible" role="alert">
+    <storng>Your account has been created successfully...</storng>
+     <button class="btn btn-close" data-bs-dismiss="alert"></button>
+  </div>
+ <div class="alert alert-warning alert-dismissible fade show" role="alert">
+    <strong>⚠️ This is a dismissible warning alert!</strong>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+  <div class="alert alert-success">
+  <strong>Success!</strong> You should <a href="./read.html" class="alert-link">read this message</a>.
+</div>
+
+<!--Nav bar-->
+<nav class="navbar navbar-expand-lg bg-dark">
+    <article class="container-fluid">
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+        <a href="">Menu</a>
+    </article>
+</nav>
+
     <div class="row">
         <div class="col-md">div 1</div>
         <div class="col-md">div 2</div>
@@ -61,5 +88,69 @@
             <td>Pune</td>
         </tr>
     </table>
+
+    <!--Form-->
+    <div class="container mt-5">
+    <form action="">
+        <div class="md-3">
+            <label for="" class="form-label">Username:</label>
+            <input type="text" class="form-control-md">
+        </div>
+        
+
+         <div class="md-3">
+            <label for="" class="form-label">Password:</label>
+            <input type="password" class="form-control-md">
+        </div>
+         
+
+        <button class="btn btn-outline-primary">Submit</button>
+    </form>
+    </div>
+    <br>
+    <br>
+
+     <form action="">
+        <div class="md-3">
+            <label for="" class="form-label">Username:</label>
+            <input type="text" class="form-control-md">
+        </div>
+         <div class="md-3">
+            <label for="" class="form-label">Email:</label>
+            <input type="text" class="form-control-md">
+        </div>
+
+         <div class="md-3">
+            <label for="" class="form-label">Password:</label>
+            <input type="password" class="form-control-md">
+        </div>
+        <div class="md-3">
+            <label for="" class="form-label">Conform Password:</label>
+            <input type="password" class="form-control-md">
+        </div>
+        <div class="md-3">
+            <label for="" class="form-label">Phone:</label>
+            <input type="phone" class="form-control-md">
+        </div>
+        <button class="btn btn-outline-primary">Submit</button>
+    </form>
+    
+    <!--img-->
+    <img src="./fruit.jpeg" class="rounded-circle" height="360px" width="300px"></img>
+    <img src="./fruit.jpeg" clas="rounded" height="360px" width="300px"></img >
+    <img src="./fruit.jpeg" class="img-thumbnail" height="360px" width="300px"></img>
+    <img src="./fruit.jpeg" class="img-fluid"></img><br>
+
+    <!--Sppiner-->
+    <div class="spinner spinner-grow text-success"></div>Loading
+    <div class="spinner spinner-border text-primary"></div><span>Loading</span>
+
+    <!--Progress Bar-->
+    <div class="progress">
+       <div class="progress-bar bg-success progress-bar-striped progress-animated" style="width: 30%"></div>
+    </div>
+
+
+
 </body>
 </html>

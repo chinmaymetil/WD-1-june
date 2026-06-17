@@ -1,0 +1,50 @@
+.banner {
+  height: 200px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 8px;
+}
+.banner img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* image crop करून fit करते */
+  border-radius: 8px;
+}
+.category-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover; /* image crop करून fit करते */
+  border-radius: 6px;
+}
+
+.pharmacy {
+  background-color: #20c997; /* teal */
+}
+
+.petcare {
+  background-color: #ffc107; /* yellow */
+  color: #000;
+}
+
+.babycare {
+  background-color: #0dcaf0; /* light blue */
+  color: #000;
+}
+
+.category-card {
+  text-align: center;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  transition: transform 0.3s;
+  background-color: #fff;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
