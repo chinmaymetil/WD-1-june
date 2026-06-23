@@ -46,10 +46,6 @@
 //switch case
 
 let time=10
-
-
-
-
 switch(time){
     case 6:
         console.log("Good Morning");
