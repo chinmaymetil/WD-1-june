@@ -1,5 +1,5 @@
 //DOM
-// document.getElementById()
+//document.getElementById()
 let c=document.getElementById("h11")
 c.style.backgroundColor="purple"
 c.style.color="white"
@@ -25,7 +25,27 @@ for(let j=0;j<b.length;j++){
 
 
 // document.querySelector()
+let button = document.querySelector("#btn");
+
+button.addEventListener("click", function() {
+  // Loop through items using for loop
+  for (let i = 1; i <= 3; i++) {
+    // Select each item by nth-child inside #container
+    let item = document.querySelector(`#container .item:nth-child(${i})`);
+    item.style.color = "blue";
+    item.textContent = `Item ${i} changed!`;
+  }
+});
 
 
 // document.querySelectorAll()
 
+// Select all divs with class "box"
+let boxes = document.getElementsByClassName("box");
+
+// Loop through each div
+for (let i = 0; i < boxes.length; i++) {
+  boxes[i].style.backgroundColor = "lightblue";
+  boxes[i].style.padding = "10px";
+  boxes[i].textContent = `Box ${i + 1} changed!`;
+}
