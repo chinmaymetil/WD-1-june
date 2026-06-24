@@ -1,0 +1,53 @@
+/* Navbar hover */
+.navbar .nav-link {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.navbar .nav-link:hover {
+  color: #007bff;
+  transform: scale(1.1);
+}
+
+/* Hero button hover */
+.hero .btn {
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.hero .btn:hover {
+  background: #007bff;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Project card hover */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Skills icons hover */
+#skills i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+#skills i:hover {
+  transform: rotate(10deg) scale(1.2);
+  color: #007bff;
+}
+
+/* Fade-in animation for sections */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s forwards;
+}
+section:nth-child(2) { animation-delay: 0.3s; }
+section:nth-child(3) { animation-delay: 0.6s; }
+section:nth-child(4) { animation-delay: 0.9s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

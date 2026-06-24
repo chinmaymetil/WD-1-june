@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chinmay's Portfolio</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .hero {
+      background: linear-gradient(to right, #007bff, #00c6ff);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .project-card:hover {
+      transform: scale(1.05);
+      transition: 0.3s;
+    }
+    footer {
+      background: #f8f9fa;
+      padding: 20px;
+      text-align: center;
+      
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Chinmay's Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Hi, I'm Chinmay 👋</h1>
+    <p>Aspiring IT Professional | Web Developer</p>
+    <a href="#projects" class="btn btn-light mt-3">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container my-5">
+    <h2 class="text-center mb-4">About Me</h2>
+    <p class="text-center">I have completed B.Sc. in Computer Science and I am passionate about building static webpages using HTML, CSS, and Bootstrap. My goal is to secure an entry-level IT job and showcase my projects with clean design and functionality.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="container my-5">
+    <h2 class="text-center mb-4">Skills</h2>
+    <div class="row text-center">
+      <div class="col-md-3"><i class="fab fa-html5 fa-3x text-danger"></i><p>HTML</p></div>
+      <div class="col-md-3"><i class="fab fa-css3-alt fa-3x text-primary"></i><p>CSS</p></div>
+      <div class="col-md-3"><i class="fab fa-bootstrap fa-3x text-purple"></i><p>Bootstrap</p></div>
+      <div class="col-md-3"><i class="fas fa-database fa-3x text-success"></i><p>SQL</p></div>
+    </div>
+  </section>
+
+  <section id="projects" class="container my-5">
+  <h2 class="text-center mb-4">Projects</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card project-card">
+        <img src="project1.jpg" class="card-img-top" alt="Tourist Management System">
+        <div class="card-body text-center">
+          <h5 class="card-title">Tourist Management System</h5>
+          <p class="card-text">A project to manage tourist bookings and packages efficiently.</p>
+          <a href="https://github.com/yourusername/project1" class="btn btn-primary">View Code</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="container my-5">
+    <h2 class="text-center mb-4">Contact Me</h2>
+    <p class="text-center">📧 Email: chinmaymetil111@gmail.com | 🔗 LinkedIn: linkedin.com/in/yourprofile | 💻 GitHub: github.com/yourusername</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Chinmay's Portfolio</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
