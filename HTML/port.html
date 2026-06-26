@@ -11,25 +11,86 @@
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-    }
-    .hero {
-      background: linear-gradient(to right, #007bff, #00c6ff);
-      color: white;
-      padding: 80px 20px;
-      text-align: center;
-    }
-    .project-card:hover {
-      transform: scale(1.05);
-      transition: 0.3s;
-    }
-    footer {
-      background: #f8f9fa;
-      padding: 20px;
-      text-align: center;
-      
-    }
+   body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #121212; /* Dark background */
+  color: #e0e0e0; /* Light text */
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #68fd4a, #3adf79); /* Black gradient */
+  border-bottom: 1px solid #2c2c2c; /* subtle divider */
+}
+.navbar .nav-link {
+  color: #e0e0e0 !important;
+  transition: color 0.3s ease;
+}
+.navbar .nav-link:hover {
+  color: #00c6ff !important; /* Cyan glow */
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #000000, #1a1a1a, #2c2c2c); /* Dark gradient */
+  color: #e0e0e0;
+  padding: 100px 20px;
+  text-align: center;
+}
+.hero h1 {
+  color: #00c6ff; /* Cyan accent */
+}
+.hero p {
+  color: #b0b0b0; /* Soft gray */
+}
+.hero img {
+  border: 4px solid #00c6ff; /* Neon cyan border */
+  box-shadow: 0 0 20px rgba(0,198,255,0.6); /* Glow effect */
+}
+.hero .btn {
+  background-color: #00c6ff;
+  color: #121212;
+  border: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.hero .btn:hover {
+  background-color: #ff6584; /* Pink hover */
+  transform: scale(1.05);
+}
+
+/* Section Headings */
+section h2 {
+  color: #00c6ff;
+  font-weight: 600;
+  position: relative;
+}
+section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #ff6584;
+  margin: 10px auto;
+}
+
+/* Project Cards */
+.project-card {
+  background-color: #1f1f1f;
+  color: #e0e0e0;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Footer */
+footer {
+  background: #0d0d0d;
+  color: #e0e0e0;
+}
+
+
   </style>
 </head>
 <body>
@@ -54,6 +115,8 @@
 
   <!-- Hero Section -->
   <section class="hero">
+    <img src="./chinmay1.jpg" alt="Chinmay Metil" 
+       class="rounded-circle mb-3" width="150" height="150">
     <h1>Hi, I'm Chinmay 👋</h1>
     <p>Aspiring IT Professional | Web Developer</p>
     <a href="#projects" class="btn btn-light mt-3">View My Work</a>
@@ -81,10 +144,10 @@
   <div class="row justify-content-center">
     <div class="col-md-6">
       <div class="card project-card">
-        <img src="project1.jpg" class="card-img-top" alt="Tourist Management System">
+        <img src="./project1.png" class="card-img-top" alt="GuideInn">
         <div class="card-body text-center">
-          <h5 class="card-title">Tourist Management System</h5>
-          <p class="card-text">A project to manage tourist bookings and packages efficiently.</p>
+          <h5 class="card-title">GuidenInn</h5>
+          <p class="card-text">A project to manage Online Guide Booking</p>
           <a href="https://github.com/yourusername/project1" class="btn btn-primary">View Code</a>
         </div>
       </div>
@@ -96,14 +159,14 @@
   <!-- Contact Section -->
   <section id="contact" class="container my-5">
     <h2 class="text-center mb-4">Contact Me</h2>
-    <p class="text-center">📧 Email: chinmaymetil111@gmail.com | 🔗 LinkedIn: linkedin.com/in/yourprofile | 💻 GitHub: github.com/yourusername</p>
+    <p class="text-center">📧 Email: chinmaymetil111@gmail.com | 🔗 LinkedIn: www.linkedin.com/in/chinmay-metil-9604b7413 | 💻 GitHub: https://github.com/chinmaymetil</p>
   </section>
 
   <!-- Footer -->
-  <footer>
+  <center><footer>
     <p>&copy; 2026 Chinmay's Portfolio</p>
   </footer>
-
+  </center>
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
