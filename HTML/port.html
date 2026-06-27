@@ -3,21 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chinmay's Portfolio</title>
-  <link rel="stylesheet" href="./port.css">
-  <!-- Bootstrap CSS -->
+  <title>Chinmay Metil | Portfolio</title>
+<link rel="stylesheet" href="./port.css?v=1">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-  <!-- Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg">
+  <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
-      <a class="navbar-brand fw-bold text-glow" href="#">Chinmay's Portfolio</a>
+      <a class="navbar-brand fw-bold" href="#">CM<span class="text-accent">.</span></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -32,61 +28,122 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <img src="./chinmay.jpg" alt="Chinmay Metil" 
-       class="rounded-circle mb-3 profile-pic" width="150" height="150">
-    <h1>Hi, I'm <span class="text-glow">Chinmay 👋</span></h1>
-    <p>Aspiring IT Professional | Web Developer</p>
-    <a href="#projects" class="btn btn-primary mt-3">View My Work</a>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="container my-5">
-    <h2 class="text-center mb-4">About Me</h2>
-    <p class="text-center">I have completed B.Sc. in Computer Science and I am passionate about building static webpages using HTML, CSS, and Bootstrap. My goal is to secure an entry-level IT job and showcase my projects with clean design and functionality.</p>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="container my-5">
-    <h2 class="text-center mb-4">Skills</h2>
-    <div class="row text-center">
-      <div class="col-md-3"><i class="fab fa-html5 fa-3x text-danger"></i><p>HTML</p></div>
-      <div class="col-md-3"><i class="fab fa-css3-alt fa-3x text-primary"></i><p>CSS</p></div>
-      <div class="col-md-3"><i class="fab fa-bootstrap fa-3x text-purple"></i><p>Bootstrap</p></div>
-      <div class="col-md-3"><i class="fas fa-database fa-3x text-success"></i><p>SQL</p></div>
+  <section class="hero d-flex flex-column align-items-center justify-content-center">
+    <div class="hero-blur-effect"></div>
+    <div class="hero-img-wrapper mb-4">
+      <img src="./chinmay.jpg" alt="Chinmay Metil" class="profile-pic">
+    </div>
+    <p class="greeting-tag">Welcome to my space</p>
+    <h1 class="hero-title fw-bold">Hi, I'm <span class="text-gradient">Chinmay Metil</span></h1>
+    <p class="hero-subtitle">B.Sc. Computer Science Graduate & Aspiring IT Professional</p>
+    <div class="hero-btns mt-4">
+      <a href="#projects" class="btn btn-primary-custom me-3">Explore Work</a>
+      <a href="#contact" class="btn btn-secondary-custom">Let's Talk</a>
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="container my-5">
-    <h2 class="text-center mb-4">Projects</h2>
+  <section id="about" class="container py-5 section-padding">
     <div class="row justify-content-center">
-      <div class="col-md-6">
-        <div class="card project-card">
-          <img src="./project1.png" class="card-img-top" alt="GuideInn">
-          <div class="card-body text-center">
-            <h5 class="card-title">GuidenInn</h5>
-            <p class="card-text">A project to manage Online Guide Booking</p>
-            <a href="https://github.com/yourusername/project1" class="btn btn-primary">View Code</a>
+      <div class="col-md-9 text-center">
+        <h2 class="section-heading mb-4">About Me</h2>
+        <p class="about-text">
+          I am a driven **B.Sc. Computer Science** graduate passionate about craft-ing clean, responsive, and visually aesthetic web architectures. With a solid foundation in front-end design and back-end logic, I love transforming complex ideas into simple, functional digital solutions. Ready to step into the corporate world as a fresher and make an impact.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="container py-5 section-padding">
+    <h2 class="text-center section-heading mb-5">Tech Stack</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-6 col-md-3">
+        <div class="skill-box">
+          <div class="icon-wrapper html-icon"><i class="fab fa-html5"></i></div>
+          <h5>HTML5</h5>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="skill-box">
+          <div class="icon-wrapper css-icon"><i class="fab fa-css3-alt"></i></div>
+          <h5>CSS3</h5>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="skill-box">
+          <div class="icon-wrapper bs-icon"><i class="fab fa-bootstrap"></i></div>
+          <h5>Bootstrap</h5>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="skill-box">
+          <div class="icon-wrapper sql-icon"><i class="fas fa-database"></i></div>
+          <h5>SQL</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="container py-5 section-padding">
+    <h2 class="text-center section-heading mb-5">Featured Project</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8">
+        <div class="project-card-new">
+          <div class="card-img-container">
+            <img src="./project1.png" alt="GuideInn Website" class="img-fluid">
+          </div>
+          <div class="card-content">
+            <span class="project-category">Web Application</span>
+            <h4 class="fw-bold my-2">GuideInn</h4>
+            <p class="text-muted-custom">An intuitive online guide booking system created to streamline and digitize historical site tours and management.</p>
+            <div class="card-footer-custom mt-4">
+              <a href="https://github.com/chinmaymetil" target="_blank" class="project-link">View Source <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="container my-5">
-    <h2 class="text-center mb-4">Contact Me</h2>
-    <p class="text-center">📧 Email: chinmaymetil111@gmail.com | 🔗 LinkedIn: www.linkedin.com/in/chinmay-metil-9604b7413 | 💻 GitHub: https://github.com/chinmaymetil</p>
+  <section id="contact" class="container py-5 section-padding">
+    <h2 class="text-center section-heading mb-4">Connect With Me</h2>
+    <p class="text-center text-muted-custom mb-5">Let's build something beautiful together. Reach out via any platform!</p>
+    <div class="row g-4 justify-content-center text-center">
+      <div class="col-md-4">
+        <a href="mailto:chinmaymetil111@gmail.com" class="contact-card-link">
+          <div class="contact-box">
+            <i class="fas fa-envelope fa-xl mb-3 text-accent"></i>
+            <h6>Email Me</h6>
+            <p>chinmaymetil111@gmail.com</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="https://www.linkedin.com/in/chinmay-metil-9604b7413" target="_blank" class="contact-card-link">
+          <div class="contact-box">
+            <i class="fab fa-linkedin-in fa-xl mb-3 text-accent"></i>
+            <h6>LinkedIn</h6>
+            <p>Connect Professionally</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="https://github.com/chinmaymetil" target="_blank" class="contact-card-link">
+          <div class="contact-box">
+            <i class="fab fa-github fa-xl mb-3 text-accent"></i>
+            <h6>GitHub</h6>
+            <p>Check My Repositories</p>
+          </div>
+        </a>
+      </div>
+    </div>
   </section>
 
-  <!-- Footer -->
   <footer>
-    <p>&copy; 2026 Chinmay's Portfolio</p>
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2026 Chinmay Metil. Handcrafted with precision.</p>
+    </div>
   </footer>
 
-  <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
