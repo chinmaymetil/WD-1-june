@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vintage Throttle | Premium Motorcycles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Global Styles & Color Palette */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #111111; /* Rich Matte Black */
+            color: #f5f5f5; /* Off-White Text */
+            overflow-x: hidden;
+        }
+
+        /* Gold Highlights */
+        .text-gold {
+            color: #B89742 !important;
+        }
+        .btn-gold {
+            background-color: #B89742;
+            color: #111111;
+            font-weight: 600;
+            border: 2px solid #B89742;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .btn-gold:hover {
+            background-color: transparent;
+            color: #B89742;
+        }
+        .btn-outline-gold {
+            background-color: transparent;
+            color: #B89742;
+            font-weight: 600;
+            border: 2px solid #B89742;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .btn-outline-gold:hover {
+            background-color: #B89742;
+            color: #111111;
+        }
+
+        /* Navbar Customization */
+        .navbar {
+            background-color: rgba(17, 17, 17, 0.95) !important;
+            border-bottom: 1px solid rgba(184, 151, 66, 0.2);
+            backdrop-filter: blur(5px);
+        }
+        .navbar-brand {
+            font-weight: 800;
+            letter-spacing: 2px;
+            font-size: 1.5rem;
+        }
+        .nav-link {
+            color: #f5f5f5 !important;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #B89742 !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.9)), 
+                        url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1920&auto=format&fit=crop') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        /* Section Global Settings */
+        .section-padding {
+            padding: 80px 0;
+        }
+        .section-title {
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #B89742;
+            margin: 15px auto 0 auto;
+        }
+
+        /* Models Section (Cards) */
+        .bike-card {
+            background-color: #1a1a1a;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            border-radius: 0;
+        }
+        .bike-card:hover {
+            transform: translateY(-10px);
+            border-color: #B89742;
+        }
+        .bike-card img {
+            border-radius: 0;
+            filter: grayscale(20%);
+            transition: filter 0.3s ease;
+        }
+        .bike-card:hover img {
+            filter: grayscale(0%);
+        }
+
+        /* Specs Section Table */
+        .specs-table th, .specs-table td {
+            padding: 15px;
+            border-color: rgba(184, 151, 66, 0.1);
+        }
+
+        /* Testimonials Carousel */
+        .carousel-item {
+            padding: 30px;
+        }
+        .testimonial-icon {
+            font-size: 2.5rem;
+            color: rgba(184, 151, 66, 0.3);
+        }
+
+        /* Contact & Footer */
+        footer {
+            background-color: #0a0a0a;
+            border-top: 1px solid rgba(184, 151, 66, 0.2);
+            padding: 40px 0 20px 0;
+        }
+        .form-control {
+            background-color: #1a1a1a;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #f5f5f5;
+            border-radius: 0;
+        }
+        .form-control:focus {
+            background-color: #222;
+            border-color: #B89742;
+            color: #f5f5f5;
+            box-shadow: none;
+        }
+        .social-icons a {
+            color: #f5f5f5;
+            font-size: 1.3rem;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+        .social-icons a:hover {
+            color: #B89742;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-gold" href="#">THE VINTAGE THROTTLE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#models">Models</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#specs">Specifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-8 col-lg-6">
+                    <h1 class="hero-title mb-3">RIDE THE <span class="text-gold">LEGEND.</span></h1>
+                    <p class="lead mb-4 text-secondary" style="font-weight: 300;">Built for the rebels, crafted for the endless roads. Experience pure power and iconic heritage.</p>
+                    <a href="#models" class="btn btn-gold px-4 py-2 me-3">Explore Models</a>
+                    <a href="#contact" class="btn btn-outline-gold px-4 py-2">Book a Ride</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="section-padding container">
+        <h2 class="text-center section-title">Iconic Machines</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card bike-card h-100 text-white">
+                    <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?q=80&w=600&auto=format&fit=crop" class="card-img-top" alt="Stealth Black">
+                    <div class="card-body">
+                        <h5 class="card-title text-gold fw-bold">The Stealth Black</h5>
+                        <p class="card-text text-secondary small">Pure matte black elegance combined with unmistakable thumping power.</p>
+                        <a href="#specs" class="btn btn-outline-gold btn-sm w-100 mt-2">View Specs</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bike-card h-100 text-white">
+                    <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=600&auto=format&fit=crop" class="card-img-top" alt="Chrome Cruiser">
+                    <div class="card-body">
+                        <h5 class="card-title text-gold fw-bold">The Chrome Cruiser</h5>
+                        <p class="card-text text-secondary small">Shining heritage that mirrors your passion for classic highway cruising.</p>
+                        <a href="#specs" class="btn btn-outline-gold btn-sm w-100 mt-2">View Specs</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bike-card h-100 text-white">
+                    <img src="https://images.unsplash.com/photo-1532344214108-1b6d425db572?q=80&w=600&auto=format&fit=crop" class="card-img-top" alt="Desert Storm">
+                    <div class="card-body">
+                        <h5 class="card-title text-gold fw-bold">The Desert Storm</h5>
+                        <p class="card-text text-secondary small">Built to conquer rough terrains with a rugged, vintage military look.</p>
+                        <a href="#specs" class="btn btn-outline-gold btn-sm w-100 mt-2">View Specs</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs" class="section-padding" style="background-color: #161616;">
+        <div class="container">
+            <h2 class="text-center section-title">Technical Specifications</h2>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <img src="https://images.unsplash.com/photo-1615887023516-9b6bcd559e87?q=80&w=600&auto=format&fit=crop" class="img-fluid border border-secondary p-2" alt="Engine Close-up">
+                </div>
+                <div class="col-lg-7">
+                    <h3 class="fw-bold mb-4">The Heart of the <span class="text-gold">Machine</span></h3>
+                    <table class="table table-dark table-striped table-hover specs-table">
+                        <tbody>
+                            <tr>
+                                <th scope="row"><i class="fa-solid fa-gear text-gold me-2"></i> Engine Type</th>
+                                <td>Single Cylinder, 4 Stroke, Air-Cooled</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><i class="fa-solid fa-bolt text-gold me-2"></i> Displacement</th>
+                                <td>349 cc</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><i class="fa-solid fa-horse text-gold me-2"></i> Max Power</th>
+                                <td>20.2 BHP @ 6100 rpm</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><i class="fa-solid fa-gauge-high text-gold me-2"></i> Max Torque</th>
+                                <td>27 Nm @ 4000 rpm</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><i class="fa-solid fa-gas-pump text-gold me-2"></i> Fuel Capacity</th>
+                                <td>13.5 Litres</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><i class="fa-solid fa-shield-halved text-gold me-2"></i> Braking System</th>
+                                <td>Dual Channel ABS</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="section-padding container text-center">
+        <h2 class="section-title">Riders' Voice</h2>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner col-md-8 mx-auto">
+                <div class="carousel-item active">
+                    <i class="fa-solid fa-quote-left testimonial-icon mb-3"></i>
+                    <p class="fs-5 italic">"The heavy thump and the vintage black layout of this machine always turn heads wherever I go. It's not just a motorcycle, it's an emotion."</p>
+                    <h5 class="text-gold fw-bold mt-3">- Rahul Deshmukh</h5>
+                    <p class="text-secondary small">Pune, Highway Cruiser</p>
+                </div>
+                <div class="carousel-item">
+                    <i class="fa-solid fa-quote-left testimonial-icon mb-3"></i>
+                    <p class="fs-5 italic">"Long rides feel effortless. The dual-channel ABS and robust low-end torque give immense confidence on both highways and city streets."</p>
+                    <h5 class="text-gold fw-bold mt-3">- Vikram Patil</h5>
+                    <p class="text-secondary small">Mumbai, Wanderer</p>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-5 mb-4">
+                <div class="col-md-6">
+                    <h4 class="text-gold fw-bold mb-3">JOIN THE CLUB</h4>
+                    <p class="text-secondary small">Sign up with your details to receive premium updates, ride invitations, and customization tips directly to your inbox.</p>
+                    <form class="row g-2 mt-2">
+                        <div class="col-8">
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="col-4">
+                            <button type="submit" class="btn btn-gold w-100">Join</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h4 class="text-gold fw-bold mb-3">CONNECT WITH US</h4>
+                    <p class="text-secondary small">Follow our journeys and ride stories on social media.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.1);">
+            <div class="text-center text-secondary small mt-3">
+                <p>&copy; 2026 The Vintage Throttle. Crafted with Passion using Bootstrap.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
