@@ -3,365 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chinmay Metil | Portfolio</title>
+  <title>Chinmay Portfolio</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
-  <style>
-    /* --- Global Styles & Variable Definitions --- */
-    :root {
-      --bg-main: #090d16;          /* Deep Cyber Midnight Black */
-      --bg-section: #0b111e;       /* Velvet Dark for Contrast Sections */
-      --bg-card: #131b2e;          /* Premium Glassy Card Base */
-      --border-subtle: rgba(255, 255, 255, 0.05);
-      
-      --text-main: #f3f4f6 !important;        /* Crisp Minimal White */
-      --text-muted: #9ca3af !important;       /* Sleek Ash Grey */
-      
-      --accent-color: #10b981;     /* Vivid Emerald Green */
-      --accent-glow: rgba(16, 185, 129, 0.15);
-      --accent-gradient: linear-gradient(135deg, #10b981 0%, #059669 100%);
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: var(--bg-main) !important;
-      color: var(--text-main) !important;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .section-padding {
-      padding-top: 110px;
-      padding-bottom: 110px;
-    }
-
-    /* Forced Dark Background for all sections to kill any white flashing */
-    section {
-      background-color: var(--bg-main) !important;
-    }
-
-    #about, #projects {
-      background-color: var(--bg-section) !important;
-      border-top: 1px solid var(--border-subtle);
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    /* --- Typography & Aesthetic Helpers --- */
-    .text-accent { 
-      color: var(--accent-color) !important; 
-    }
-
-    .text-muted-custom { 
-      color: var(--text-muted) !important; 
-      font-size: 1rem;
-      line-height: 1.7;
-    }
-
-    .text-gradient {
-      background: linear-gradient(135deg, #ffffff 40%, #10b981 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      display: inline-block;
-    }
-
-    /* --- Glassmorphic Navbar --- */
-    .navbar {
-      background: rgba(9, 13, 22, 0.85) !important;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-subtle) !important;
-      padding: 16px 0;
-    }
-
-    .navbar-brand {
-      font-size: 1.4rem;
-      letter-spacing: -0.5px;
-      color: var(--text-main) !important;
-    }
-
-    .navbar .nav-link {
-      color: var(--text-muted) !important;
-      font-weight: 500;
-      font-size: 0.95rem;
-      margin-left: 24px;
-      transition: color 0.3s ease, transform 0.2s ease;
-    }
-
-    .navbar .nav-link:hover {
-      color: var(--text-main) !important;
-      transform: translateY(-1px);
-    }
-
-    /* --- Premium Split Hero Section --- */
-    .hero {
-      position: relative;
-      min-height: 90vh;
-      padding: 140px 0 80px 0;
-      background-color: var(--bg-main) !important;
-    }
-
-    .hero-blur-effect {
-      position: absolute;
-      width: 450px;
-      height: 450px;
-      background: rgba(16, 185, 129, 0.06);
-      filter: blur(130px);
-      top: 15%;
-      right: 10%;
-      z-index: 1;
-    }
-
-    .hero-title {
-      font-size: 3.8rem;
-      letter-spacing: -1px;
-      margin-bottom: 18px;
-      color: var(--text-main) !important;
-    }
-
-    .hero-subtitle {
-      color: var(--text-muted) !important;
-      font-size: 1.3rem;
-      max-width: 550px;
-      font-weight: 400;
-      line-height: 1.6;
-    }
-
-    /* फोटोची साईझ वाढवून २८०px केली आहे आणि परफेक्ट गोल ठेवली आहे */
-    .hero-img-wrapper {
-      position: relative;
-      width: 280px;  
-      height: 280px; 
-      display: inline-block;
-      z-index: 2;
-    }
-
-    .hero .profile-pic {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid rgba(255, 255, 255, 0.1);
-      padding: 6px;
-      background: var(--bg-card);
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
-      transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-    }
-
-    .hero .profile-pic:hover {
-      transform: scale(1.03) translateY(-5px);
-      border-color: var(--accent-color);
-      box-shadow: 0 0 30px rgba(16, 185, 129, 0.25);
-    }
-
-    .greeting-tag {
-      background: rgba(16, 185, 129, 0.08) !important;
-      color: var(--accent-color) !important;
-      padding: 6px 18px;
-      border-radius: 30px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: 0.8px;
-      margin-bottom: 20px;
-      display: inline-block;
-      border: 1px solid rgba(16, 185, 129, 0.15);
-    }
-
-    /* --- Premium Buttons --- */
-    .btn-primary-custom {
-      background: var(--accent-gradient) !important;
-      color: #ffffff !important;
-      padding: 12px 30px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      border: none;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 20px rgba(16, 185, 129, 0.25);
-    }
-
-    .btn-primary-custom:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 7px 25px rgba(16, 185, 129, 0.45);
-    }
-
-    .btn-secondary-custom {
-      background: transparent !important;
-      color: var(--text-main) !important;
-      padding: 12px 30px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      border: 1px solid rgba(255, 255, 255, 0.15) !important;
-      text-decoration: none;
-      transition: all 0.3s ease;
-    }
-
-    .btn-secondary-custom:hover {
-      background: rgba(255, 255, 255, 0.04) !important;
-      border-color: var(--text-main) !important;
-      transform: translateY(-2px);
-    }
-
-    /* --- Section Headings --- */
-    .section-heading {
-      font-size: 2.2rem;
-      font-weight: 700;
-      letter-spacing: -0.5px;
-      color: var(--text-main) !important;
-    }
-
-    /* --- About Styling --- */
-    .about-text {
-      font-size: 1.15rem;
-      line-height: 1.8;
-      color: var(--text-muted) !important;
-    }
-
-    /* --- Tech Stack Cards --- */
-    .skill-box {
-      background: var(--bg-card) !important;
-      border: 1px solid var(--border-subtle) !important;
-      padding: 35px 20px;
-      border-radius: 14px;
-      transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-      text-align: center;
-    }
-
-    .skill-box h5 {
-      font-size: 1.1rem;
-      font-weight: 600;
-      margin-top: 18px;
-      margin-bottom: 0;
-      color: var(--text-main) !important;
-    }
-
-    .icon-wrapper {
-      width: 65px;
-      height: 65px;
-      margin: 0 auto;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(255, 255, 255, 0.04);
-      transition: all 0.3s ease;
-    }
-
-    .skill-box:hover {
-      transform: translateY(-6px);
-      border-color: rgba(16, 185, 129, 0.3) !important;
-      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4), 0 0 15px rgba(16, 185, 129, 0.1);
-    }
-
-    /* Tech Icon Colors */
-    .html-icon i { color: #f97316; }
-    .css-icon i { color: #3b82f6; }
-    .bs-icon i { color: #a855f7; }
-
-    /* --- Premium Project Card --- */
-    .project-card-new {
-      background: var(--bg-card) !important;
-      border-radius: 20px;
-      overflow: hidden;
-      border: 1px solid var(--border-subtle) !important;
-      transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    }
-
-    .card-img-container {
-      overflow: hidden;
-      background: #111827 !important;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .card-img-container img {
-      width: 100%;
-      height: auto;
-      transition: transform 0.6s ease;
-    }
-
-    .card-content {
-      padding: 35px;
-    }
-
-    .project-category {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-      color: var(--accent-color) !important;
-      font-weight: 700;
-    }
-
-    .project-link {
-      color: var(--text-main) !important;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: color 0.3s ease;
-      display: inline-block;
-    }
-
-    .project-link:hover {
-      color: var(--accent-color) !important;
-    }
-
-    .project-card-new:hover {
-      transform: translateY(-8px);
-      border-color: rgba(16, 185, 129, 0.3) !important;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(16, 185, 129, 0.15);
-    }
-
-    /* --- Contact & Networking Blocks --- */
-    .contact-card-link {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .contact-box {
-      background: var(--bg-card) !important;
-      padding: 35px 20px;
-      border-radius: 14px;
-      border: 1px solid var(--border-subtle) !important;
-      transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-    }
-
-    .contact-box h6 {
-      font-weight: 600;
-      font-size: 1.05rem;
-      margin-bottom: 6px;
-      color: var(--text-main) !important;
-    }
-
-    .contact-box p {
-      color: var(--text-muted) !important;
-      font-size: 0.9rem;
-      margin-bottom: 0;
-    }
-
-    .contact-box:hover {
-      transform: translateY(-5px);
-      border-color: var(--accent-color) !important;
-      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3), 0 0 15px rgba(16, 185, 129, 0.1);
-    }
-
-    /* --- Footer --- */
-    footer {
-      padding: 45px 0;
-      border-top: 1px solid var(--border-subtle);
-      background-color: var(--bg-main) !important;
-      color: var(--text-muted) !important;
-      font-size: 0.9rem;
-    }
-  </style>
+  <link rel="stylesheet" href="./portfolio.css">
 </head>
 <body>
 
@@ -393,7 +40,9 @@
           <p class="hero-subtitle mb-4">B.Sc. Computer Science Graduate & Aspiring IT Professional</p>
           <div class="hero-btns">
             <a href="#projects" class="btn btn-primary-custom me-3">Explore Work</a>
-            <a href="#contact" class="btn btn-secondary-custom">Let's Talk</a>
+            <a href="./Chinmay Metil Resume.pdf" target="_blank" class="btn btn-secondary-custom">
+              <i class="fas fa-file-pdf me-2 text-accent"></i>View Resume
+            </a>
           </div>
         </div>
         
@@ -413,7 +62,7 @@
         <div class="col-md-9 text-center">
           <h2 class="section-heading mb-4">About Me</h2>
           <p class="about-text">
-            I am a driven <strong>B.Sc. Computer Science</strong> graduate passionate about crafting clean, responsive, and visually aesthetic web architectures. With a solid foundation in front-end design and back-end logic, I love transforming complex ideas into simple, functional digital solutions. Ready to step into the corporate world as a fresher and make an impact.
+            I am a <strong>B.Sc. Computer Science</strong> graduate. I love building clean, beautiful, and user-friendly websites. I have good knowledge of both front-end design and back-end logic. As a fresher, I am excited to start my career in the corporate world and learn new things.
           </p>
         </div>
       </div>
@@ -442,6 +91,7 @@
             <h5>Bootstrap</h5>
           </div>
         </div>
+      </div>
     </div>
   </section>
 
@@ -462,7 +112,9 @@
                 <a href="https://github.com/chinmaymetil" target="_blank" class="project-link">View Source <i class="fas fa-arrow-right ms-1"></i></a>
               </div>
             </div>
+          </div>
         </div>
+      </div>
     </div>
   </section>
 
@@ -502,12 +154,36 @@
     </div>
   </section>
 
+  <div class="guide-wrapper">
+  <div class="guide-info-box" id="guideInfoBox">
+    <div class="guide-header">
+      <h6><i class="fas fa-robot me-2"></i>GuideInn Assistant</h6>
+      <button class="btn-close-guide" onclick="toggleGuide()">&times;</button>
+    </div>
+    <div class="guide-body">
+      <p><strong>GuideInn</strong> हा माझा फायनल इयर प्रोजेक्ट आहे. हा एक ऑनलाइन गाईड बुकिंग प्लॅटफॉर्म आहे, ज्याद्वारे ऐतिहासिक ठिकाणांना भेट देणारे पर्यटक त्यांच्यासाठी सोयीस्कर गाईड सहज बुक करू शकतात.</p>
+      <div class="tech-badges">
+        <span class="badge">Java / ASP.NET</span>
+        <span class="badge">SQL Server</span>
+      </div>
+    </div>
+  </div>
+
+  <button class="guide-circle-btn" onclick="startGuideLoading()">
+    <svg class="loading-svg" width="60" height="60">
+      <circle class="loading-circle-bg" cx="30" cy="30" r="26"></circle>
+      <circle class="loading-circle" id="loadingCircle" cx="30" cy="30" r="26"></circle>
+    </svg>
+    <i class="fas fa-comment-dots id-icon" id="guideIcon"></i>
+  </button>
+</div>
   <footer>
     <div class="container text-center">
-      <p class="mb-0">&copy; 2026 Chinmay Metil. </p>
+      <p class="mb-0">&copy; 2026 Chinmay Metil.</p>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./portfolio.js"></script>
 </body>
 </html>
