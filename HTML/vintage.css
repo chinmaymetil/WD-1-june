@@ -313,13 +313,13 @@ footer {
 .social-icons a:hover {
     color: #B89742;
 }
-/* Select Dropdown साठी अतिरिक्त स्टाईल */
+/* Select Dropdown */
 select.form-select option {
     background-color: #1a1a1a;
     color: #f5f5f5;
 }
 
-/* फॉर्म लेबल्सचा रंग पांढरा/ग्रे ठेवण्यासाठी */
+/* form label disply white and gray colour*/
 .form-label {
     margin-bottom: 5px;
     font-weight: 600;

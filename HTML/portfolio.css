@@ -387,12 +387,12 @@ footer {
   z-index: 5;
 }
 
-/* SVG लोडिंग सर्कल डिझाईन */
+/* SVG  */
 .loading-svg {
   position: absolute;
   top: 0;
   left: 0;
-  transform: rotate(-90deg); /* लोडिंग वरून सुरू होण्यासाठी */
+  transform: rotate(-90deg); /* loading  */
 }
 
 .loading-circle-bg {

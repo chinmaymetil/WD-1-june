@@ -7,11 +7,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 <i class="fa-solid fa-circle-check text-gold mb-3" style="font-size: 4rem;"></i>
                 <h3 class="text-gold fw-bold mb-2">THANK YOU FOR BOOKING!</h3>
                 <p class="text-secondary">Your ride is reserved. Our team will contact you shortly to confirm the details.</p>
-            </div>
-        `;
+            </div> `;
     });
 });
-// सर्व बाईक्सचा टेक्निकल डेटा ऑब्जेक्टमध्ये सेव्ह केला आहे
+// tech spec
 const bikeData = {
     benelli: {
         name: "The Italian Symphony (Benelli 600i)",
@@ -45,18 +44,18 @@ const bikeData = {
     }
 };
 
-// सर्व "View Specs" बटनांना सिलेक्ट करणे
+//  "View Specs" 
 const specButtons = document.querySelectorAll('.spec-btn');
 
-// क्लिक इव्हेंट लिसनर जोडणे
+// listner
 specButtons.forEach(button => {
     button.addEventListener('click', function(e) {
-        // बटनचा 'data-bike' व्हॅल्यू मिळवणे (उदा. benelli, bmw, gt650)
+        
         const selectedBike = this.getAttribute('data-bike');
         const data = bikeData[selectedBike];
 
         if (data) {
-            // HTML मधील स्पेसिफिकेशन आणि फोटो डायनॅमिकली अपडेट करणे
+            // HTML spec and photo dynamic
             document.getElementById('spec-name').innerText = data.name;
             document.getElementById('spec-engine').innerText = data.engine;
             document.getElementById('spec-disp').innerText = data.displacement;
@@ -65,7 +64,7 @@ specButtons.forEach(button => {
             document.getElementById('spec-fuel').innerText = data.fuel;
             document.getElementById('spec-brakes').innerText = data.brakes;
             
-            // फोटो अपडेट करणे
+            // photo update
             document.getElementById('spec-img').src = data.img;
             document.getElementById('spec-img').alt = data.name;
         }
