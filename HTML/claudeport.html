@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chinmay Metil — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FAFAF7;
+    --ink:#1B1B1B;
+    --ink-soft:#5B5B57;
+    --line:#E4E2DA;
+    --accent:#3452FF;
+    --accent-soft:#EEF0FF;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  ::selection{background:var(--accent); color:#fff;}
+
+  a{color:inherit; text-decoration:none;}
+
+  .wrap{
+    max-width:920px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+
+  /* subtle dot texture */
+  .bg-texture{
+    position:fixed;
+    inset:0;
+    background-image:radial-gradient(var(--line) 1px, transparent 1px);
+    background-size:28px 28px;
+    opacity:0.5;
+    pointer-events:none;
+    z-index:0;
+  }
+
+  header{
+    position:sticky; top:0;
+    z-index:10;
+    background:rgba(250,250,247,0.85);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:18px 32px;
+    max-width:920px; margin:0 auto;
+  }
+  .logo{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:14px;
+    letter-spacing:0.02em;
+  }
+  .logo span{color:var(--accent);}
+  .nav-links{display:flex; gap:28px; font-size:14px; color:var(--ink-soft);}
+  .nav-links a{transition:color .2s ease;}
+  .nav-links a:hover{color:var(--ink);}
+
+  section{position:relative; z-index:1;}
+
+  /* HERO */
+  .hero{
+    padding:120px 0 96px;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--accent);
+    letter-spacing:0.04em;
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:24px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:8px; height:8px;
+    background:var(--accent);
+    border-radius:50%;
+    display:inline-block;
+  }
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(40px, 6vw, 68px);
+    line-height:1.08;
+    letter-spacing:-0.01em;
+    max-width:11ch;
+  }
+  h1 em{
+    font-style:italic;
+    color:var(--accent);
+  }
+  .hero-sub{
+    margin-top:24px;
+    font-size:18px;
+    color:var(--ink-soft);
+    max-width:52ch;
+  }
+  .hero-cta{
+    margin-top:36px;
+    display:flex; gap:16px; flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-block;
+    padding:12px 22px;
+    border-radius:999px;
+    font-size:14px;
+    font-weight:500;
+    transition:transform .2s ease, background .2s ease;
+  }
+  .btn-primary{
+    background:var(--ink);
+    color:var(--paper);
+  }
+  .btn-primary:hover{transform:translateY(-2px); background:var(--accent);}
+  .btn-ghost{
+    border:1px solid var(--line);
+  }
+  .btn-ghost:hover{transform:translateY(-2px); border-color:var(--ink);}
+
+  /* SECTION HEADING */
+  .sec-head{
+    display:flex; align-items:baseline; gap:14px;
+    margin-bottom:36px;
+  }
+  .sec-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--ink-soft);
+  }
+  .sec-title{
+    font-family:'Fraunces', serif;
+    font-size:28px;
+    font-weight:500;
+  }
+  .sec-line{
+    flex:1;
+    height:1px;
+    background:var(--line);
+  }
+
+  /* ABOUT */
+  .about{padding:64px 0;}
+  .about-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:48px;
+  }
+  .about p{color:var(--ink-soft); max-width:56ch;}
+  .about p + p{margin-top:16px;}
+  .stack{
+    display:flex; flex-wrap:wrap; gap:8px;
+    margin-top:8px;
+  }
+  .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    padding:6px 12px;
+    border:1px solid var(--line);
+    border-radius:6px;
+    color:var(--ink-soft);
+  }
+
+  /* WORK */
+  .work{padding:64px 0;}
+  .project{
+    display:grid;
+    grid-template-columns:80px 1fr auto;
+    gap:24px;
+    align-items:center;
+    padding:28px 0;
+    border-bottom:1px solid var(--line);
+    transition:padding-left .25s ease;
+  }
+  .project:hover{padding-left:8px; background:var(--accent-soft);}
+  .project:first-child{border-top:1px solid var(--line);}
+  .p-year{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--ink-soft);
+  }
+  .p-title{
+    font-family:'Fraunces', serif;
+    font-size:22px;
+    font-weight:500;
+  }
+  .p-desc{
+    color:var(--ink-soft);
+    font-size:14px;
+    margin-top:4px;
+  }
+  .p-link{
+    font-size:13px;
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--accent);
+    white-space:nowrap;
+  }
+
+  /* CONTACT */
+  .contact{padding:96px 0 120px;}
+  .contact-card{
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:20px;
+    padding:56px 48px;
+    text-align:center;
+  }
+  .contact-card h2{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(28px, 4vw, 40px);
+    margin-bottom:16px;
+  }
+  .contact-card p{color:#B8B8B4; max-width:44ch; margin:0 auto 28px;}
+  .contact-links{
+    display:flex; justify-content:center; gap:24px; flex-wrap:wrap;
+    font-size:14px;
+  }
+  .contact-links a{
+    border-bottom:1px solid transparent;
+    padding-bottom:2px;
+    transition:border-color .2s ease;
+  }
+  .contact-links a:hover{border-color:var(--paper);}
+
+  footer{
+    text-align:center;
+    padding:32px;
+    font-size:13px;
+    color:var(--ink-soft);
+    font-family:'IBM Plex Mono', monospace;
+  }
+
+  @media (max-width:640px){
+    .nav-links{display:none;}
+    .about-grid{grid-template-columns:1fr;}
+    .project{grid-template-columns:1fr; gap:6px;}
+    .p-link{justify-self:start;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+
+  :focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:3px;
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-texture"></div>
+
+<header>
+  <nav>
+    <div class="logo">Chinmay<span>.</span>Metil</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">AVAILABLE FOR WORK</div>
+    <h1>Building calm, <em>considered</em> software.</h1>
+    <p class="hero-sub">I'm Chinmay Metil, a product designer and front-end developer who cares about the small details that make an interface feel right.</p>
+    <div class="hero-cta">
+      <a href="#work" class="btn btn-primary">See my work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <span class="sec-title">About</span>
+      <span class="sec-line"></span>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>I've spent the last six years designing and building products for early-stage startups — usually the first design hire, wearing whatever hat the day requires.</p>
+        <p>I like problems with real constraints: tight timelines, small teams, and users who'll tell you exactly what they think. Outside of work I collect film cameras and read too much about typography.</p>
+      </div>
+      <div>
+        <div class="tag" style="border:none; padding:0; font-size:13px; color:var(--ink); margin-bottom:12px;">Currently working with</div>
+        <div class="stack">
+          <span class="tag">Figma</span>
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Framer Motion</span>
+          <span class="tag">Swift</span>
+          <span class="tag">Notion</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <span class="sec-title">Selected work</span>
+      <span class="sec-line"></span>
+    </div>
+
+    <div class="project">
+      <div class="p-year">2026</div>
+      <div>
+        <div class="p-title">Northline</div>
+        <div class="p-desc">A scheduling tool for small clinics — redesigned booking flow, cut no-shows by 22%.</div>
+      </div>
+      <a href="#" class="p-link">View case →</a>
+    </div>
+
+    <div class="project">
+      <div class="p-year">2025</div>
+      <div>
+        <div class="p-title">Fieldnote</div>
+        <div class="p-desc">Offline-first note app for researchers working without reliable connectivity.</div>
+      </div>
+      <a href="#" class="p-link">View case →</a>
+    </div>
+
+    <div class="project">
+      <div class="p-year">2024</div>
+      <div>
+        <div class="p-title">Marlowe</div>
+        <div class="p-desc">Design system and component library adopted across four product teams.</div>
+      </div>
+      <a href="#" class="p-link">View case →</a>
+    </div>
+
+    <div class="project">
+      <div class="p-year">2023</div>
+      <div>
+        <div class="p-title">Kettle & Coal</div>
+        <div class="p-desc">Brand and site for a small-batch coffee roaster — packaging to point of sale.</div>
+      </div>
+      <a href="#" class="p-link">View case →</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <h2>Let's build something worth using.</h2>
+      <p>I'm currently taking on a few new projects for late 2026. If that's you, say hello.</p>
+      <div class="contact-links">
+        <a href="chinmaymetil111@gmail.com">chinmaymetil111@gmail.com</a>
+        <a href="https://www.linkedin.com/in/chinmay-metil-9604b7413">LinkedIn</a>
+        <a href="https://github.com/chinmaymetil">GitHub</a>
+        <a href="">Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Alex Rivera — designed &amp; built by hand.</footer>
+
+</body>
+</html>
