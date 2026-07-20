@@ -8,5 +8,5 @@
        // input Method
 
        let a= prompt("Enter Your Name:")
-       document.writeln("Your nmae is",a)
+       document.writeln("Your name is ", a)
 
